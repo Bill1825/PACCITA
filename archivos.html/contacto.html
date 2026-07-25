@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Paccita</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="../archivos.css/contacto.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="nav-logo"><img src="../RECURSOS/logo.png" alt="Paccita"></a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="colecciones.html">Colecciones</a></li>
+                <li><a href="proceso.html">Proceso</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="encabezado-contacto">
+            <div data-aos="fade-up">
+                <span>CONTACTO</span>
+                <h1>Hablemos de tu próxima pieza favorita</h1>
+                <p>Cuéntanos qué tienes en mente; estaremos felices de ayudarte a crear algo especial.</p>
+            </div>
+        </section>
+        <section class="contenido-contacto">
+            <div class="informacion-contacto" data-aos="fade-right">
+                <span>ESCRÍBENOS</span>
+                <h2>Estamos cerca de ti</h2>
+                <p>Para pedidos personalizados, consultas o más información sobre nuestras colecciones.</p>
+                <a href="mailto:Emprendimientlyp@gmail.co" class="dato-contacto">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span><strong>Correo</strong>Emprendimientlyp@gmail.com</span>
+                </a>
+                <a href="https://www.instagram.com/paccita.paz/" target="_blank" rel="noopener" class="dato-contacto">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span><strong>Instagram</strong>@paccita.paz</span>
+                </a>
+                <div class="dato-contacto">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>
+                        <strong>Atención</strong>Lunes a sábado · 9:00 a.m. – 8:00 p.m.
+                    </span>
+                </div>
+            </div>
+            <form class="formulario-contacto card border-0 shadow-sm" data-aos="fade-left" action="#" method="post">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+                <label for="correo">Correo electrónico</label>
+                <input id="correo" name="correo" type="email" placeholder="nombre@correo.com" required>
+                <label for="mensaje">¿Cómo podemos ayudarte?</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos sobre la pieza que imaginas" required></textarea>
+                <button type="submit" class="btn">Enviar mensaje 
+                    <i class="fa-solid fa-paper-plane ms-2" aria-hidden="true">
+                    </i>
+                </button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-logo"><img src="../RECURSOS/logo.png" alt="Paccita"></div>
+        <p>© 2026 Accesorios artesanales hechos a mano.</p>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 700, once: true, offset: 80 });</script>
+</body>
+</html>

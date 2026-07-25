@@ -254,6 +254,13 @@ footer {
     margin-bottom: 10px;
 }
 
+.footer-logo img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
 @media (max-width: 900px) {
     .collections-hero,
     .collection-layout,

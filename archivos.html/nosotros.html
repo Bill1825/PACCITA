@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nosotros | Paccita</title>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="stylesheet" href="../archivos.css/nosotros.css">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
@@ -14,16 +17,16 @@
 
     <header>
         <nav class="navbar">
-            <a href="index.html" class="nav-logo">
+            <a href="../index.html" class="nav-logo">
                 <img src="../RECURSOS/logo.png" alt="Paccita">
             </a>
 
             <ul class="nav-links">
-                <li><a href="index.html">Inicio</a></li>
+                <li><a href="../index.html">Inicio</a></li>
                 <li><a href="nosotros.html">Nosotros</a></li>
                 <li><a href="colecciones.html">Colecciones</a></li>
-                <li><a href="index.html#proceso">Proceso</a></li>
-                <li><a href="index.html#contacto">Contacto</a></li>
+                <li><a href="proceso.html">Proceso</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
@@ -31,7 +34,7 @@
     <main>
 
         <section class="about-hero">
-            <div class="about-hero-text">
+            <div class="about-hero-text" data-aos="fade-right">
                 <span>NUESTRA HISTORIA</span>
                 <h1>Creaciones hechas con calma, detalle y corazón</h1>
                 <p>
@@ -41,16 +44,16 @@
             </div>
 
             <div class="about-hero-image">
-                <img src="../RECURSOS/Duna.jpg" alt="Bolso artesanal Paccita">
+                <img src="../RECURSOS/Duna.jpg" alt="Bolso artesanal Paccita" data-aos="fade-left">
             </div>
         </section>
 
         <section class="story-section">
-            <div class="story-image">
+            <div class="story-image" data-aos="fade-right">
                 <img src="../RECURSOS/DTS.jpg" alt="Detalle del proceso artesanal">
             </div>
 
-            <div class="story-text">
+            <div class="story-text" data-aos="fade-left">
                 <span>QUIÉNES SOMOS</span>
                 <h2>Una marca que celebra lo hecho a mano</h2>
                 <p>
@@ -72,19 +75,19 @@
             </div>
 
             <div class="values-grid">
-                <article class="value-card">
+                <article class="value-card card border-0 shadow-sm" data-aos="zoom-in">
                     <span>01</span>
                     <h3>Paciencia</h3>
                     <p>Cada punto se trabaja con atención para lograr una pieza cuidada y duradera.</p>
                 </article>
 
-                <article class="value-card">
+                <article class="value-card card border-0 shadow-sm" data-aos="zoom-in" data-aos-delay="120">
                     <span>02</span>
                     <h3>Autenticidad</h3>
                     <p>Ninguna creación es exactamente igual a otra; cada una lleva su propio carácter.</p>
                 </article>
 
-                <article class="value-card">
+                <article class="value-card card border-0 shadow-sm" data-aos="zoom-in" data-aos-delay="240">
                     <span>03</span>
                     <h3>Cercanía</h3>
                     <p>Diseñamos pensando en personas reales, estilos reales y momentos especiales.</p>
@@ -93,17 +96,17 @@
         </section>
 
         <section class="atelier-section">
-            <div class="atelier-text">
+            <div class="atelier-text" data-aos="fade-right">
                 <span>EL PROCESO</span>
                 <h2>Del hilo a una pieza con historia</h2>
                 <p>
                     Trabajamos en pequeñas colecciones para cuidar cada detalle: la forma,
                     la textura, los acabados y la sensación de llevar algo hecho con cariño.
                 </p>
-                <a href="../archivos.html/colecciones.html" class="btn">Ver colecciones</a>
+                <a href="colecciones.html" class="btn">Ver colecciones <i class="fa-solid fa-arrow-right ms-2" aria-hidden="true"></i></a>
             </div>
 
-            <div class="atelier-gallery">
+            <div class="atelier-gallery" data-aos="fade-left">
                 <img src="../RECURSOS/AURORA.jpeg" alt="Bolso Aurora">
                 <img src="../RECURSOS/BRISA PACIFICA.jpeg" alt="Bolso Brisa Pacífica">
                 <img src="../RECURSOS/ALMA MOKA.jpeg" alt="Bolso Alma Moka">
@@ -113,10 +116,12 @@
     </main>
 
     <footer>
-        <div class="footer-logo"> <img src="../RECURSOS/logo.png" alt=""></div>
+        <div class="footer-logo"> <img src="../RECURSOS/logo.png" alt="Paccita"></div>
         <p>© 2026 Accesorios artesanales hechos a mano.</p>
     </footer>
 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 700, once: true, offset: 80 });</script>
 </body>
 
 </html>

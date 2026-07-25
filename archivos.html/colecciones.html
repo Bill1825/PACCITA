@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Colecciones | Paccita</title>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="stylesheet" href="../archivos.css/colecciones.css">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
@@ -14,16 +17,16 @@
 
     <header>
         <nav class="navbar">
-            <a href="index.html" class="nav-logo">
+            <a href="../index.html" class="nav-logo">
                 <img src="../RECURSOS/logo.png" alt="Paccita">
             </a>
 
             <ul class="nav-links">
-                <li><a href="index.html">Inicio</a></li>
+                <li><a href="../index.html">Inicio</a></li>
                 <li><a href="nosotros.html">Nosotros</a></li>
                 <li><a href="colecciones.html">Colecciones</a></li>
-                <li><a href="index.html#proceso">Proceso</a></li>
-                <li><a href="index.html#contacto">Contacto</a></li>
+                <li><a href="proceso.html">Proceso</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
@@ -31,7 +34,7 @@
     <main>
 
         <section class="collections-hero">
-            <div class="collections-hero-text">
+            <div class="collections-hero-text" data-aos="fade-right">
                 <span>COLECCIONES</span>
                 <h1>Cada colección tiene su propio ritmo</h1>
                 <p>
@@ -41,14 +44,14 @@
             </div>
 
             <div class="collections-hero-image">
-                <img src="../RECURSOS/clcc.PNG" alt="Bolso Brisa Pacifica">
+                <img src="../RECURSOS/clcc.PNG" alt="Bolso Brisa Pacifica" data-aos="fade-left">
             </div>
         </section>
 
         <section class="collection-section">
             <div class="collection-intro">
                 <span>COLECCIÓN 01</span>
-                <h2>Knot Theory</h2>
+                <h2>Teoría de nudos</h2>
                 <p>
                     Una colección definida por nudos, tramas visibles y siluetas con presencia.
                     Pensada para quienes buscan textura y un acabado artesanal protagonista.
@@ -60,21 +63,21 @@
                 </div>
 
                 <div class="collection-products">
-                    <article>
+                    <article class="card border-0 shadow-sm" data-aos="fade-up">
                         <img src="../RECURSOS/Cœur Croisé.jpg" alt="Cœur Croisé">
                         <h3>Knot Cherry</h3>
                         <p>Color vibrante y diseño estructural.</p>
                     </article>
 
-                         <article>
-                        <img src="../RECURSOS/CLUTCH.jpeg" alt="Bubble Knot Clutch">
-                        <h3>Bubble Knot Clutch</h3>
+                         <article class="card border-0 shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                        <img src="../RECURSOS/CLUTCH.jpeg" alt="Cartera de mano con nudos burbuja">
+                        <h3>Cartera de nudos burbuja</h3>
                         <p>Contraste profundo y tejido marcado.</p>
                     </article>
 
-                    <article>
-                        <img src="../RECURSOS/HTBAG.jpeg" alt="Bubble Knot Mini Bag">
-                        <h3>Bubble Knot Mini Bag</h3>
+                    <article class="card border-0 shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                        <img src="../RECURSOS/HTBAG.jpeg" alt="Bolso pequeño con nudos burbuja">
+                        <h3>Bolso pequeño de nudos</h3>
                         <p>Ligera, cálida y con textura suave.</p>
                     </article>
                 </div>
@@ -84,7 +87,7 @@
         <section class="collection-section soft-section">
             <div class="collection-intro">
                 <span>COLECCIÓN 02</span>
-                <h2>Midnight Sun</h2>
+                <h2>Sol de medianoche</h2>
                 <p>
                     Inspirada en atardeceres dorados, tonos luminosos y piezas que acompañan
                     planes tranquilos con una sensación alegre y relajada.
@@ -109,7 +112,7 @@
                     </article>
 
                     <article>
-                        <img src="../RECURSOS/Brisa.jpeg" alt="Bolso Ocaso">
+                        <img src="../RECURSOS/Brisa.jpeg" alt="Bolso Brisa">
                         <h3>Brisa</h3>
                         <p>Tonos cálidos para llevar de día o de noche.</p>
                     </article>
@@ -157,7 +160,7 @@
                     </article>
 
                                         <article>
-                        <img src="../RECURSOS/Alma Libre.jpeg" alt="ALMA LIBRE">
+                        <img src="../RECURSOS/Alma Libre.jpeg" alt="Alma Libre">
                         <h3>Alma Líbre</h3>
                         <p>Versátil, cálida y atemporal.</p>
                     </article>
@@ -182,12 +185,12 @@
                 </article>
 
                 <article>
-                    <img src="../RECURSOS/NEBULA BLACK.jpeg" alt="NEBULA BLACK">
+                    <img src="../RECURSOS/NEBULA BLACK.jpeg" alt="Bolso negro Nébula">
                     <h3>Nébula Black</h3>
                 </article>
 
                 <article>
-                    <img src="../RECURSOS/AURORA.jpeg" alt="AURORA">
+                    <img src="../RECURSOS/AURORA.jpeg" alt="Aurora">
                     <h3>Aurora</h3>
                 </article>
 
@@ -206,17 +209,19 @@
                     Podemos trabajar colores, detalles y acabados personalizados a partir
                     de la colección que más te guste.
                 </p>
-                <a href="index.html#contacto" class="btn">Hacer un pedido</a>
+                <a href="contacto.html" class="btn"><i class="fa-solid fa-bag-shopping me-2" aria-hidden="true"></i>Hacer un pedido</a>
             </div>
         </section>
 
     </main>
 
     <footer>
-        <div class="footer-logo">Paccita</div>
+        <div class="footer-logo"><img src="../RECURSOS/logo.png" alt="Paccita"></div>
         <p>© 2026 Accesorios artesanales hechos a mano.</p>
     </footer>
 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 700, once: true, offset: 80 });</script>
 </body>
 
 </html>
